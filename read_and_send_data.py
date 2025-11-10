@@ -1,5 +1,4 @@
 import pandas as pd
-import requests
 import time
 import json
 from  datetime import datetime
@@ -42,7 +41,8 @@ class df_Something:
                     },
                     'fields':{
                         field:value
-                    }
+                    },
+                    'timestamp': int(time.time()*1e9)
                 }
 
 class df_OresFeed(df_Something):
@@ -136,4 +136,4 @@ class df_ConveyorBelt(df_Something):
 # 该方法我们写到了所有变量类型的父类`df_Something`里
 
 # ===== 5. send package =====
-
+# 见 multiproc_test.py
