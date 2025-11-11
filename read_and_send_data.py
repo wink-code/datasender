@@ -15,7 +15,7 @@ TAG_COLS = None
 FIELD_COLS = None
 TIME_COL = [1]
 BATCH_SIZE = 100
-POST_URL = 'http://localhost:8080/telegraf'
+
 INTERVAL_SEC = 1
 
 # ===== 2.&3. read and clean =====
